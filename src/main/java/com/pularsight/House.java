@@ -1,19 +1,7 @@
 package com.pularsight;
 
 
-/**
- * Represents a house asset. Extends Asset with address, condition,
- * square footage, and lot size. Value is overridden based on condition
- * and square footage plus a lot-size bonus.
- *
- * Condition codes:
- *   1 - Excellent : $180.00 / sq ft
- *   2 - Good      : $130.00 / sq ft
- *   3 - Fair      :  $90.00 / sq ft
- *   4 - Poor      :  $80.00 / sq ft
- *
- * Plus $0.25 per sq ft of lot size.
- */
+
 public class House extends Asset {
 
     public static final int EXCELLENT = 1;
