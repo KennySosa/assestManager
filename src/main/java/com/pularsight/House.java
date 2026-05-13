@@ -1,6 +1,6 @@
 package com.pularsight;
 
-//yipie
+
 
 public class House extends Asset {
 
@@ -47,10 +47,10 @@ public class House extends Asset {
         }
     }
 
-    /**
-     * Calculates current value:
-     *   (rate per sq ft based on condition × squareFoot) + (0.25 × lotSize)
-     */
+
+     //Calculates current value:
+      // (rate per sq ft based on condition × squareFoot) + (0.25 × lotSize)
+
     @Override
     public double getValue() {
         double ratePerSqFt;
